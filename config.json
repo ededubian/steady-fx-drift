@@ -1,0 +1,16 @@
+{
+  "slug": "predicted-forex-week-01",
+  "asset_class": "fx",
+  "time_in_force": "gtc",
+  "symbols": [
+    "EUR-USD.KRAKEN",
+    "GBP-USD.KRAKEN",
+    "AUD-USD.KRAKEN",
+    "USD-CAD.KRAKEN"
+  ],
+  "size": {
+    "notional": "500.00"
+  },
+  "interval_sec": 43200,
+  "max_orders": 32
+}
